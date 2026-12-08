@@ -5,6 +5,7 @@
 Проектирую и поддерживаю фреймворки автоматизации тестирования для API и UI. 
 
 **Автоматизация и тестирование:**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Requests](https://img.shields.io/badge/Requests-2A2A2A?style=for-the-badge&logo=python&logoColor=white)
@@ -15,6 +16,7 @@
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
 **Бэкенд и базы данных:**
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![Alembic](https://img.shields.io/badge/Alembic-6B4226?style=for-the-badge&logo=python&logoColor=white)
