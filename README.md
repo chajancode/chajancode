@@ -59,5 +59,5 @@
 
 ### Как со мной связаться
 
-*   **Telegram:** [@твой_ник_в_тг](https://t.me/chajanfntst)
+*   **Telegram:** [chajanfntst](https://t.me/chajanfntst)
 *   **Email:** `chajancode@gmail.com`
